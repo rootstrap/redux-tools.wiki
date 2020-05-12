@@ -1,8 +1,7 @@
-# API Reference
 ### Top-Level Exports
 
 - createAction(type)
-- createThunk(actionName, thunk)
+- [createThunk(actionName, thunk)](https://github.com/rootstrap/redux-tools/wiki/createThunk)
 - createReducer(initialState, actionHandlers)
 - thunkMiddleware(parseError)
 - useStatus(actionNamePrefix)
