@@ -1,12 +1,12 @@
 ### Top-Level Exports
 
-- [createAction(type)](/createAction)
-- [createThunk(actionName, thunk)](/createThunk)
-- [createReducer(initialState, actionHandlers)](/createReducer)
-- [thunkMiddleware(parseError)](/thunkMiddleware)
-- [useStatus(actionNamePrefix)](/useStatus)
-- [useLoading(actionNamePrefix)](/useLoading)
-- [statusReducer](/statusReducer)
+- [createAction(type)](createAction)
+- [createThunk(actionName, thunk)](createThunk)
+- [createReducer(initialState, actionHandlers)](createReducer)
+- [thunkMiddleware(parseError)](thunkMiddleware)
+- [useStatus(actionNamePrefix)](useStatus)
+- [useLoading(actionNamePrefix)](useLoading)
+- [statusReducer](statusReducer)
 
 
 ### Importing
