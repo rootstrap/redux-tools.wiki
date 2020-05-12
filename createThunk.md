@@ -18,7 +18,7 @@ The returned `actionThunk` also has the following action creators:
 #### Example:
 
 ```js
-const getProfile = createActionWithThunk(
+const login = createActionWithThunk(
   'LOGIN',
   async (user, password) => {
     const response = await userService.login({ user, password })
@@ -26,16 +26,16 @@ const getProfile = createActionWithThunk(
   } 
 );
 
-dispatch(getProfile('example', 'example'))
+dispatch(login('example', 'example'))
 ```
 
-This will immediately dispatch `getProfile.request()` before calling the thunk. Then it will dispatch `getProfile.sucess(response.data)` or `getProfile.error(error)` in case an error is thrown inside the thunk.
+This will immediately dispatch `login.request()` before calling the thunk. Then it will dispatch `login.sucess(response.data)` or `login.error(error)` in case an error is thrown inside the thunk.
 
 
 You can use these to manually dispatch regular actions that match actions automatically dispatched by the middleware when the thunk succeeds or fails. Like this:
 
 ```js
-dispatch(getProfile.reset())
+dispatch(login.reset())
 ```
 This actionThunk object implements `toString` returning the action name prefix.
 
