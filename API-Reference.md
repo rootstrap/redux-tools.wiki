@@ -1,12 +1,12 @@
 ### Top-Level Exports
 
-- createAction(type)
-- [createThunk(actionName, thunk)](https://github.com/rootstrap/redux-tools/wiki/createThunk)
-- createReducer(initialState, actionHandlers)
-- thunkMiddleware(parseError)
-- useStatus(actionNamePrefix)
-- useLoading(actionNamePrefix)
-- statusReducer
+- [createAction(type)](/createAction)
+- [createThunk(actionName, thunk)](/createThunk)
+- [createReducer(initialState, actionHandlers)](/createReducer)
+- [thunkMiddleware(parseError)](/thunkMiddleware)
+- [useStatus(actionNamePrefix)](/useStatus)
+- [useLoading(actionNamePrefix)](/useLoading)
+- [statusReducer](/statusReducer)
 
 
 ### Importing
