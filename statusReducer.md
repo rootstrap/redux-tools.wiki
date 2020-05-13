@@ -14,7 +14,7 @@ import { statusReducer } from '@rootstrap/redux-tools'
 
 const rootReducer = combineReducers({
   // ...your other reducers here
-  // you have to pass statusReducer under 'actionStatus' key,
-  actionStatus: statusReducer
+  // you have to pass statusReducer under 'statusReducer' key,
+  statusReducer
 })
 ```
