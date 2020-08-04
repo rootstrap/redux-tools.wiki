@@ -3,7 +3,7 @@
 - [createAction(type)](createAction)
 - [createThunk(actionName, thunk)](createThunk)
 - [createReducer(initialState, actionHandlers)](createReducer)
-- [thunkMiddleware(parseError)](thunkMiddleware)
+- [thunkMiddleware](thunkMiddleware)
 - [useStatus(actionNamePrefix)](useStatus)
 - [useLoading(actionNamePrefix)](useLoading)
 - [statusReducer](statusReducer)
