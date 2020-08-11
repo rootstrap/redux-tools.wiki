@@ -29,5 +29,5 @@ const thunkWithParsing = thunkMiddleware.withConfig({
   praseResponse: yourParseResponseFunction
 })
 
-const middlewareEnhancer = applyMiddleware(thunkMiddleware);
+const middlewareEnhancer = applyMiddleware(thunkWithParsing);
 ```
