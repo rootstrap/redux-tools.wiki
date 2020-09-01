@@ -19,7 +19,7 @@ export default function configureStore(preloadedState) {
 }
 ```
 
-The middleware has an option to parse responses and errors for you, you can use this functionality, in the context of the previous example, like this:
+The middleware has an option to parse responses and errors for you. Following the previous example, you can use this functionality like this:
 
 ```js
 import { thunkMiddleware } from '@rootstrap/redux-tools';
